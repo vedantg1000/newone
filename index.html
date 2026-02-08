@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>VedantFlix</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">VedantFlix</div>
+
+    <div class="nav-right">
+        <input type="text" placeholder="Search...">
+        <img src="https://i.pravatar.cc/40" class="profile">
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>My Premium Collection</h1>
+        <p>Watch exclusive edits and series</p>
+        <button class="play-btn" onclick="openShow('show1')">Watch Now</button>
+    </div>
+</section>
+
+<section class="section">
+
+<h2>Trending Now</h2>
+
+<div class="cards">
+
+<div class="card" onclick="openShow('show1')">
+<img src="https://i.redd.it/h7uga1bv24fz.jpg">
+<div class="card-overlay">
+<h3>Game Of Thrones Season 1</h3>
+</div>
+</div>
+
+<div class="card" onclick="openShow('show2')">
+<img src="https://www.themoviedb.org/t/p/original/8a3eSqvrIJyX9vn5WA9RLfHiytr.jpg">
+<div class="card-overlay">
+<h3>Game Of Thrones Season 2</h3>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
